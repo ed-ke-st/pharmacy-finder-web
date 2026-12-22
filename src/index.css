@@ -1,0 +1,81 @@
+@import 'tailwindcss' source('.');
+
+/* Colours swap in dark mode, so components never need dark: variants. */
+:root {
+  --page: #f3f6f4;
+  --surface: #ffffff;
+  --ink: #14231c;
+  --muted: #4d5f56;
+  --line: #c3cfc8;
+  --field: #71857a;
+  --brand: #0b5d3b;
+  --on-brand: #ffffff;
+  --notice: #fdf1d3;
+  --you: #1c62d6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #0e1613;
+    --surface: #17221d;
+    --ink: #e8f0ec;
+    --muted: #a5b6ad;
+    --line: #34453c;
+    --field: #7d9287;
+    --brand: #7fd3a8;
+    --on-brand: #0b2118;
+    --notice: #3a3014;
+    --you: #4f8df5;
+  }
+}
+
+@theme inline {
+  --color-page: var(--page);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-field: var(--field);
+  --color-brand: var(--brand);
+  --color-on-brand: var(--on-brand);
+  --color-notice: var(--notice);
+  --color-you: var(--you);
+
+  /* Three beats, then still. WCAG 2.2.2 asks for a pause control on motion past 5 seconds. */
+  --animate-nearest: nearest 1.6s ease-out 3;
+
+  @keyframes nearest {
+    from {
+      transform: scale(0.25);
+      opacity: 0.45;
+    }
+    to {
+      transform: scale(1);
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-page text-ink antialiased;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 3px;
+  }
+
+  /* The map fills the screen, so an outline outside its edge would never be seen. */
+  .maplibregl-canvas:focus-visible {
+    outline-offset: -4px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+::view-transition-group(*) {
+  animation-duration: 350ms;
+}

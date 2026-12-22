@@ -1,0 +1,126 @@
+{
+  "snapshotDate": "2026-12-22",
+  "rawSha256": {
+    "ptv-pharmacies.json": "4432f3b7de04c91b201a5380107d000f76fbf517af96b1b61c5e9fc1aab8a2ec",
+    "osm-pharmacies.json": "ce39440c167923549c85456aba769c971118b3126d7ea7798df8132940bf7c9e",
+    "geonames-FI.txt + geonames-AX.txt": "933f393597c4ffdaa0403a06653f833e314b5b55102c8c5469fc575055a618b3",
+    "geonames-FI-alternate-names.txt + geonames-AX-alternate-names.txt": "292e0c82ad73141766bd0051a556843b419f2437263fc5463f7242c1712e5bb8"
+  },
+  "pharmacies": {
+    "shipped": 811,
+    "fromServiceCatalogue": 793,
+    "universityFromOpenStreetMap": 18,
+    "withoutName": 0,
+    "withoutStreet": 0,
+    "placedFromOpenStreetMap": [
+      "Järvenpään Avainapteekki",
+      "Juankosken apteekki",
+      "Zeppelinin apteekki",
+      "Loimaan Uusi apteekki",
+      "Nurmeksen apteekki",
+      "Porin Asema-apteekki",
+      "Koskikeskuksen apteekki",
+      "Vihdin 1. apteekki",
+      "Jumbon Apteekki",
+      "Filialapoteket i Kumlinge",
+      "Levin apteekki"
+    ],
+    "movedToOpenStreetMapPosition": [
+      "Kontulankaaren apteekki (651 m)",
+      "Tervajoen sivuapteekki (9736 m)",
+      "Vaalan apteekki (553 m)",
+      "Lehtimäen sivuapteekki (7357 m)"
+    ],
+    "leftOutForLackOfPosition": [
+      "Konginkankaan sivuapteekki",
+      "Jomala Apotek"
+    ],
+    "onlyInOpenStreetMap": [
+      "osm:node/354875200 Ykköstien apteekki Suomusjärvi, Suomusjärvi",
+      "osm:node/417663830 Maikkulan sivuapteekki, Oulu",
+      "osm:node/510619761 Jynkän sivuapteekki, Kuopio",
+      "osm:node/1673398571 Lauritsalan apteekki, Lappeenranta",
+      "osm:node/1777225223 Törnävän apteekki, Seinäjoki",
+      "osm:node/2334627061 Lohikosken Apteekki, Jyväskylä",
+      "osm:node/2995444546 Utin apteekki, Utti",
+      "osm:node/3308010764 Pellon Apteekki, Pello",
+      "osm:node/3485266598 Suomenlinnan palvelupiste, Helsinki",
+      "osm:node/5766019809 Reposaaren sivuapteekki, Pori",
+      "osm:node/6003084263 Eräjärven palvelupiste, Eräjärvi",
+      "osm:node/6004961753 Rotuaarin apteekin palvelupiste (airside)",
+      "osm:node/6149713158 Möysän Uusi Apteekki, Lahti",
+      "osm:node/7326427811 Ahlaisten sivuapteekki, Ahlainen",
+      "osm:node/7417264798 Viljakkalan sivuapteekki, Viljakkala",
+      "osm:node/7417338585 Virtasalmen sivuapteekki, Virtasalmi",
+      "osm:node/7470433520 Västanfjärds Apotek",
+      "osm:node/8306352655 Sodankylän Apteekki palvelupiste, Luosto",
+      "osm:node/8381416663 (no name)",
+      "osm:node/8781230026 Panelian sivuapteekki, Panelia",
+      "osm:node/9329554746 VELKUAN LÄÄKEKAAPPI",
+      "osm:node/9837277698 Kuortaneen apteekin palvelupiste, Kuortane",
+      "osm:node/10994136704 (no name)",
+      "osm:node/11648649753 Riihikosken apteekki, Riihikoski",
+      "osm:node/12077278059 (no name)",
+      "osm:node/12785670397 Vaara-Karjalan apteekki (Heinävaaran palvelupiste), Heinävaara",
+      "osm:node/13334052215 Urpolan Apteekki, Mikkeli",
+      "osm:node/14140911026 Konneveden apteekki, Sumiaisten palvelupiste, Sumiainen"
+    ]
+  },
+  "places": {
+    "shipped": 994,
+    "municipalities": 310,
+    "missingMunicipalities": []
+  },
+  "placesOver1500PeopleWithNoPharmacyWithin10Km": [
+    {
+      "place": "Inari",
+      "population": 7049,
+      "km": 34.4
+    },
+    {
+      "place": "Lumijoki",
+      "population": 2016,
+      "km": 11.3
+    },
+    {
+      "place": "Pyhäranta",
+      "population": 1910,
+      "km": 15.6
+    },
+    {
+      "place": "Jokiniemi",
+      "population": 6363,
+      "km": 15.5
+    },
+    {
+      "place": "Pyhäjärvi",
+      "population": 6094,
+      "km": 13.5
+    },
+    {
+      "place": "Pyhtää",
+      "population": 4964,
+      "km": 10.7
+    },
+    {
+      "place": "Kärkölä",
+      "population": 4853,
+      "km": 15.7
+    },
+    {
+      "place": "Ruotsinpyhtää",
+      "population": 2836,
+      "km": 15.1
+    },
+    {
+      "place": "Tjudö",
+      "population": 2630,
+      "km": 11.6
+    },
+    {
+      "place": "Replot",
+      "population": 2100,
+      "km": 16.1
+    }
+  ]
+}
