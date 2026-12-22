@@ -1,6 +1,6 @@
 # ADR 001: Build the pharmacy list from the Suomi.fi service catalogue
 
-Status: proposed, awaiting Edward Stewart's review, 2026-12-22
+Status: accepted by Edward Stewart for this project, 2026-12-22. A production app would need further investigation, described below.
 
 **Context.** The app needs every pharmacy in Finland, with a position and the right to redistribute it.
 
@@ -23,5 +23,12 @@ The first version used OpenStreetMap alone. It had 775 pharmacies against the as
 - Pharmacies found only in OpenStreetMap are not added, because they may have closed. `data/audit.json` lists those more than 1 km from any shipped pharmacy.
 
 **Consequences.** 811 pharmacies ship. The combined file is under the ODbL, because it includes OpenStreetMap data. PTV also has opening hours, but a snapshot of them would go stale, so the app does not show them.
+
+**Before production.** This source is good enough for a demonstration. For a real product, the data would need more work:
+
+- Explain the gap between the 811 pharmacies here and the association's count of 828, ideally with the association or the medicines agency, Fimea.
+- Check positions against a second source, starting with the pharmacies where PTV and OpenStreetMap disagree.
+- Refresh the data on a schedule, and decide how quickly openings, closures and moves must appear.
+- Find a reliable live source before showing opening hours.
 
 **Verification.** The build stops on a partial download, a duplicate id, an invalid position or a sudden drop in count. Tests check the shipped files and the coordinate conversion. About 80% of the PTV pharmacies are within 100 m of an OpenStreetMap one.

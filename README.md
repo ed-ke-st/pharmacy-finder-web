@@ -39,6 +39,7 @@ The reasons behind the main choices are in [docs/decisions](docs/decisions).
 
 ## Known limits
 
+- **The data source suits a demonstration.** A production app would need further investigation of its coverage, positions and updates. [ADR 001](docs/decisions/001-pharmacy-data.md) lists what to check.
 - **A few pharmacies may be missing.** The list has 811. The Association of Finnish Pharmacies [counted 828](https://www.apteekkariliitto.fi/apteekkariliitto/apteekkitieto/) at the start of 2026. Two are left out because no source gives their position: Konginkankaan sivuapteekki and Jomala Apotek. When the nearest result is more than 10 km away, the app links to the official directory.
 - [data/audit.json](data/audit.json) records how each gap was handled. It also lists places of 1,500 or more people with no pharmacy within 10 km, and records found only in OpenStreetMap, which still need a check.
 - Most positions come from street addresses, so they can be some tens of metres from the door.
