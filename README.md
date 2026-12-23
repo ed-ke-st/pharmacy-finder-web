@@ -1,5 +1,6 @@
 # Nearest pharmacy in Finland (web)
 
+[![CI](https://github.com/ed-ke-st/pharmacy-finder-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ed-ke-st/pharmacy-finder-web/actions/workflows/ci.yml)
 A small web app that finds the pharmacy closest to you in Finland, including Åland. Use your current location, or search for a town or district.
 
 ![The app showing the nearest pharmacy to Helsinki Central Station](docs/screenshots/desktop-result.png)
