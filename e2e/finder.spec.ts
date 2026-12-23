@@ -143,6 +143,15 @@ test('keeps the zoom buttons clear of an error, and moves the map without draggi
   await expect.poll(async () => (await pin.boundingBox())!.x).not.toBeCloseTo(before.x, 0)
 })
 
+test('submits the exact town even when a larger town shares its prefix', async ({ page }) => {
+  await page.goto('/')
+  const search = page.getByRole('searchbox')
+  await search.fill('Tervo')
+  await search.press('Enter')
+  await expect(resultHeading(page)).toContainText('Nearest to the centre of Tervo')
+  await expect(resultHeading(page)).not.toContainText('Tervola')
+})
+
 test('explains a denied permission and works by keyboard alone', async ({ page, context }) => {
   await context.clearPermissions()
   await page.goto('/')

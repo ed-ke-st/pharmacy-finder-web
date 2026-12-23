@@ -79,6 +79,9 @@ describe('shipped data', () => {
   })
 
   it.each([
+    ['Ii', 'Ii'],
+    ['Tervo', 'Tervo'],
+    ['Tervola', 'Tervola'],
     ['helsinki', 'Helsinki'],
     ['Åbo', 'Turku'],
     ['abo', 'Turku'],
