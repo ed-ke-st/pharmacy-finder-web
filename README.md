@@ -3,7 +3,9 @@
 [![CI](https://github.com/ed-ke-st/pharmacy-finder-web/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ed-ke-st/pharmacy-finder-web/actions/workflows/ci.yml)
 A small web app that finds the pharmacy closest to you in Finland, including Åland. Use your current location, or search for a town or district.
 
-![The app showing the nearest pharmacy to Helsinki Central Station](docs/screenshots/desktop-result.png)
+| Mobile start screen | Mobile results |
+| --- | --- |
+| ![Phone showing the map of Finland, the location button and town search](docs/screenshots/phone-start.png) | ![Phone showing nearby pharmacy pins and an expanded pharmacy result](docs/screenshots/phone-result.png) |
 
 ## Run it
 
@@ -15,6 +17,23 @@ npm run dev
 ```
 
 Open the address it prints. Browsers share location only on `localhost` or HTTPS.
+
+### Try it on your phone
+
+Connect your phone and computer to the same Wi-Fi, then run these commands on your computer.
+
+```sh
+npm run build
+npm run preview -- --host
+```
+
+Open the **Network** URL Vite prints in Safari or Chrome on your phone. Search for a town, tap a pin and try opening directions to check how the mobile layout feels. For **Use my location**, open an HTTPS preview of the built site. The HTTP address on your local network cannot request your location. [Browser geolocation requirements](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
+
+### Home Screen installation
+
+Open the HTTPS build and use **Install Pharmacy Finder** when your browser offers it. In Safari on iPhone, use **Share → Add to Home Screen** and turn on **Open as Web App** when offered. Open the installed app to check the icon, startup screen and location permission. [Apple's Home Screen instructions](https://support.apple.com/en-ie/guide/iphone/iphea86e5236/27/ios/27) and [MDN's installability guide](https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable).
+
+The production build includes a branded Home Screen icon, a browser-generated splash screen on Android and portrait startup images for common iPhone display sizes. After the first online visit finishes, the service worker caches the app and its bundled pharmacy and town data. Town search works offline. Map tiles and directions still need a connection.
 
 ## Check it
 

@@ -7,6 +7,7 @@ export const strings = {
   useLocation: 'Use my location',
   useLocationShort: 'My location',
   locating: 'Finding your location…',
+  installApp: 'Install Pharmacy Finder',
   orPlace: 'Or search for a town or district',
   placeShort: 'Town or district',
   placeEmpty: 'Type a town or district first.',
