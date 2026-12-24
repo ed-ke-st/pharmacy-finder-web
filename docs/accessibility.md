@@ -25,7 +25,7 @@ The target is WCAG 2.2 level AA. We checked against it as described here, but th
 
 ## Still needs a person
 
-No screen reader or real phone has been used yet.
+Edward tried the app on an Android phone and an iPad on 2026-12-24, and it worked as expected. That was ordinary use, not an accessibility check. No one has used a screen reader or an iPhone with this app yet.
 
 1. **VoiceOver on a Mac and an iPhone, and NVDA on Windows.** Find a pharmacy by location and by town. Is each answer read once, with its warning? Is "Finding your location…" read twice?
 2. **The location prompt.** Allow it, deny it and ignore it with a screen reader on. Is the outcome announced?

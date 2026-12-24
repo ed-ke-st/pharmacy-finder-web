@@ -66,7 +66,7 @@ The reasons behind the main choices are in [docs/decisions](docs/decisions).
 - OpenFreeMap is a free service with no uptime guarantee.
 - The app does not show opening hours, stock or travel time.
 - The text is in English only. It is all in `src/strings.ts`, ready for Finnish and Swedish.
-- No screen reader or real phone has been used yet. [docs/accessibility.md](docs/accessibility.md) lists what was checked and what still needs a person.
+- Edward tried the app on an Android phone and an iPad, and it worked as expected. It has not been tried on an iPhone or with a screen reader. [docs/accessibility.md](docs/accessibility.md) lists what was checked and what still needs a person.
 
 ## Refresh the data
 
@@ -77,7 +77,9 @@ npm run data:build   # rebuilds public/data and data/audit.json
 
 ## How AI was used
 
-Claude wrote the code, tests and documentation, working from a written plan. Edward Stewart approved the proposed stack and added Tailwind. A second Claude agent reviewed the first version and found the official pharmacy list that the app now uses.
+Claude wrote most of the code, tests and documentation, working from a written plan. Edward Stewart approved the proposed stack and added Tailwind. A second Claude agent reviewed the first version and found the official pharmacy list that the app now uses.
+
+Codex made later changes. It made the app installable, with town search that works offline after the first visit, and made exact town names come first in the search.
 
 ## How the design evolved
 
