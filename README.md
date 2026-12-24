@@ -58,7 +58,15 @@ npm run data:build   # rebuilds public/data and data/audit.json
 
 ## How AI was used
 
-Claude wrote the code, tests and documentation, working from a written plan. A second Claude agent reviewed the first version and found the official pharmacy list that the app now uses. Edward Stewart approved the proposed stack, added Tailwind to it, and directed the design: a full-screen map, a round button that shrinks, and results that fold. Edward also supplied the pharmacy pin.
+Claude wrote the code, tests and documentation, working from a written plan. Edward Stewart approved the proposed stack and added Tailwind. A second Claude agent reviewed the first version and found the official pharmacy list that the app now uses.
+
+## How the design evolved
+
+The first version found nearby pharmacies and displayed them in a two-column layout. Edward wrote a design prompt for a full-screen map, a location button that shrinks when results appear, and collapsible results that keep one pharmacy's details in view. He designed the app icon in Illustrator and supplied SVG and PNG versions for the map pin. Claude implemented the redesign, and Edward refined it with a few follow-up adjustments.
+
+| First version | Redesigned |
+| --- | --- |
+| ![The first desktop version shows the nearest pharmacy in a two-column layout](docs/screenshots/desktop-before-redesign.png) | ![The redesigned desktop version shows the same pharmacy on a full-screen map with custom pins](docs/screenshots/desktop-result.png) |
 
 ## Licences
 
