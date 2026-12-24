@@ -9,6 +9,7 @@ import { getBrowserLocation, type GetLocation } from './lib/location'
 import { findNearest } from './lib/nearest'
 import { strings } from './strings'
 import { useFinder, type Origin } from './useFinder'
+import { useInstallPrompt } from './useInstallPrompt'
 
 // The map library is large, so it loads after the page works. Without it, the app still does.
 const PharmacyMap = lazy(() =>
@@ -30,6 +31,7 @@ export function App({
   now = Date.now,
 }: Props) {
   const { data, search, retryLoad, locate, choosePlace } = useFinder(loadData, getLocation)
+  const install = useInstallPrompt()
   const [announcement, setAnnouncement] = useState('')
   const [choice, setChoice] = useState<{ origin: Origin; id: string | null } | null>(null)
   const title = useRef<HTMLHeadingElement>(null)
@@ -170,6 +172,15 @@ export function App({
               {!hasResults && (
                 <div className="mt-3">
                   <DataNote snapshotDate={loaded.snapshotDate} now={now()} />
+                  {install && (
+                    <button
+                      type="button"
+                      className="mt-2 min-h-11 rounded px-1 text-sm font-semibold text-brand underline"
+                      onClick={install}
+                    >
+                      {strings.installApp}
+                    </button>
+                  )}
                 </div>
               )}
             </div>

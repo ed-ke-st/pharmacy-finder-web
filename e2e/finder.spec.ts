@@ -6,6 +6,9 @@ const STATION = { latitude: 60.1719, longitude: 24.9414, accuracy: 25 }
 const APP = 'http://localhost:4173/'
 const TILES = 'https://tiles.openfreemap.org/'
 
+// These tests intercept requests to exercise specific network failures.
+test.use({ serviceWorkers: 'block' })
+
 const locate = (page: Page) => page.getByRole('button', { name: 'Use my location' })
 const resultHeading = (page: Page) => page.getByRole('heading', { level: 2 })
 const violations = async (page: Page) =>
